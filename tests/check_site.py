@@ -7,7 +7,7 @@ import re
 import hashlib
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ("index.html", "method.html", "assessment.html", "report.html")
+PAGES = ("index.html", "method.html", "assessment.html", "report.html", "example.html")
 
 class Page(HTMLParser):
     def __init__(self):
@@ -21,8 +21,15 @@ class Page(HTMLParser):
         self.theme = None
         self.domains = 0
         self.current = []
+        self.main_nav = []
+        self.in_main_nav = False
+        self.text = []
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "nav" and a.get("aria-label") == "Main navigation":
+            self.in_main_nav = True
+        if tag == "a" and self.in_main_nav:
+            self.main_nav.append(a["href"])
         if "id" in a:
             self.ids.append(a["id"])
         if tag == "link" and a.get("rel") == "stylesheet":
@@ -42,6 +49,11 @@ class Page(HTMLParser):
             self.domains += 1
         if tag == "a" and a.get("aria-current") == "page":
             self.current.append(a["href"])
+    def handle_endtag(self, tag):
+        if tag == "nav":
+            self.in_main_nav = False
+    def handle_data(self, data):
+        self.text.append(data)
 
 def rgb(hex_color):
     return [int(hex_color[i:i+2],16)/255 for i in (0,2,4)]
@@ -55,7 +67,7 @@ def ratio(a,b):
     return (l1+.05)/(l2+.05)
 
 # A browser must never reuse an asset from a different site release.
-CSS_ASSET = "style.b203cce.css"
+CSS_ASSET = "style.b5f637c.css"
 JS_ASSET = "theme.3ace787.js"
 for asset in (CSS_ASSET, JS_ASSET):
     data = (ROOT / asset).read_bytes()
@@ -72,6 +84,7 @@ for file in PAGES:
     assert page.stylesheets == [CSS_ASSET], (file, page.stylesheets)
     assert page.scripts == [JS_ASSET], (file, page.scripts)
     assert page.current == [file], (file,page.current)
+    assert tuple(page.main_nav) == PAGES, (file,page.main_nav)
     assert len(page.ids) == len(set(page.ids)), file
     assert not re.search(r"[\u0600-\u06ff]",text), f"Untranslated material in {file}"
     pages[file] = page
@@ -93,9 +106,39 @@ css = (ROOT/CSS_ASSET).read_text(encoding="utf-8")
 for selector in (":root", "[data-theme=dark]"):
     block = css.split(selector+"{",1)[1].split("}",1)[0]
     colors = dict(re.findall(r"--([\w-]+):#([0-9a-fA-F]{6})(?:;|$)",block))
+    if selector == ":root":
+        assert (colors["bg"], colors["alt"], colors["panel"]) == ("faf9f7", "f3f3f0", "ffffff")
     for fg,bg in (("ink","bg"),("ink","panel"),("body","panel"),("muted","bg"),("muted","panel"),("accent","bg"),("accent","panel"),("accent","accent-soft"),("green","green-bg"),("blue","blue-bg"),("warn","warn-bg"),("bad","bad-bg"),("neutral","neutral-bg")):
         result = ratio(colors[fg],colors[bg])
         assert result>=4.5, (selector,fg,bg,result)
     fg="ffffff" if selector==":root" else "241b17"
     assert ratio(fg,colors["accent"])>=4.5
-print("PASS: four English pages, all local links, navigation, 10 assessment areas, versioned assets, and 28 contrast pairs.")
+# Example: check all figures and sections, without treating targets as results.
+example = pages["example.html"]
+assert all(x in example.ids for x in ("executive", "process", "inventory", "access", "gaps", "opportunities", "roadmap", "pilot", "evidence"))
+assert all(f"e-{n:03}" in example.ids for n in range(1,7))
+content = " ".join(" ".join(example.text).split())
+for phrase in (
+    "Fictional example. Not a real company or a real result.",
+    "18: 14 technicians, 3 dispatchers, 1 manager",
+    "90 reports in two weeks; 45 per week",
+    "25 email, 15 phone, 5 SMS",
+    "6 working hours", "2 working days",
+    "20 minutes per report; 15 hours per week",
+    "About 20 “when are you coming?” calls per week",
+    "6 of 9", "1 hour", "above 5,000 SEK",
+    "Ready for a limited pilot", "Prerequisites needed", "Not ready",
+    "Duration: 6 weeks. One dispatcher.",
+    "2 working hours", "12 minutes",
+    "about 6 hours per week", "Assumption to test, not a promised result.",
+    "Stop at once if an emergency is missed or customer data reaches the wrong person.",
+    "Partially verified", "Contradicted", "Declared", "Unknown",
+):
+    assert phrase in content, phrase
+assert 14 + 3 + 1 == 18
+assert 25 + 15 + 5 == 45 == 90 / 2
+assert 45 * 20 / 60 == 15
+assert 45 * (20 - 12) / 60 == 6
+for file in ("index.html", "report.html"):
+    assert pages[file].links.count("example.html") >= 2, file
+print("PASS: five English pages, all local links and navigation, 10 assessment areas, versioned assets, 28 contrast pairs, and fictional report figures and sections.")
