@@ -37,6 +37,8 @@ python3 -m http.server 8000
 
 Open `http://localhost:8000`. GitHub Pages publishes the root of `main`.
 
+The HTML pages reference content-versioned CSS and JavaScript filenames. When changing one of these assets, update its filename (first seven characters of its Git blob SHA) and all four page references, including the test constants. The unversioned assets remain temporarily for compatibility with cached pages.
+
 Run the dependency-free structural and contrast checks with `python3 tests/check_site.py`.
 
 ## License

@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 import re
+import hashlib
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = ("index.html", "method.html", "assessment.html", "report.html")
@@ -13,6 +14,8 @@ class Page(HTMLParser):
         super().__init__()
         self.ids = []
         self.links = []
+        self.stylesheets = []
+        self.scripts = []
         self.headings = 0
         self.language = None
         self.theme = None
@@ -22,6 +25,10 @@ class Page(HTMLParser):
         a = dict(attrs)
         if "id" in a:
             self.ids.append(a["id"])
+        if tag == "link" and a.get("rel") == "stylesheet":
+            self.stylesheets.append(a["href"])
+        if tag == "script" and "src" in a:
+            self.scripts.append(a["src"])
         if tag in ("a", "link") and "href" in a:
             self.links.append(a["href"])
         if tag == "script" and "src" in a:
@@ -47,6 +54,14 @@ def ratio(a,b):
     l1,l2=sorted((luminance(a),luminance(b)),reverse=True)
     return (l1+.05)/(l2+.05)
 
+# A browser must never reuse an asset from a different site release.
+CSS_ASSET = "style.b203cce.css"
+JS_ASSET = "theme.3ace787.js"
+for asset in (CSS_ASSET, JS_ASSET):
+    data = (ROOT / asset).read_bytes()
+    blob_id = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
+    assert asset.split(".")[1] == blob_id[:7], f"Update the asset filename and page references: {asset}"
+
 pages = {}
 for file in PAGES:
     text = (ROOT / file).read_text(encoding="utf-8")
@@ -54,6 +69,8 @@ for file in PAGES:
     page.feed(text)
     assert page.language == "en" and page.theme == "light", file
     assert page.headings == 1, file
+    assert page.stylesheets == [CSS_ASSET], (file, page.stylesheets)
+    assert page.scripts == [JS_ASSET], (file, page.scripts)
     assert page.current == [file], (file,page.current)
     assert len(page.ids) == len(set(page.ids)), file
     assert not re.search(r"[\u0600-\u06ff]",text), f"Untranslated material in {file}"
@@ -72,7 +89,7 @@ for file, page in pages.items():
 assert pages["method.html"].domains == 10
 assert pages["assessment.html"].domains == 10
 
-css = (ROOT/"style.css").read_text(encoding="utf-8")
+css = (ROOT/CSS_ASSET).read_text(encoding="utf-8")
 for selector in (":root", "[data-theme=dark]"):
     block = css.split(selector+"{",1)[1].split("}",1)[0]
     colors = dict(re.findall(r"--([\w-]+):#([0-9a-fA-F]{6})(?:;|$)",block))
@@ -81,4 +98,4 @@ for selector in (":root", "[data-theme=dark]"):
         assert result>=4.5, (selector,fg,bg,result)
     fg="ffffff" if selector==":root" else "241b17"
     assert ratio(fg,colors["accent"])>=4.5
-print("PASS: four English pages, all local links, navigation, 10 assessment areas, and 28 contrast pairs.")
+print("PASS: four English pages, all local links, navigation, 10 assessment areas, versioned assets, and 28 contrast pairs.")
