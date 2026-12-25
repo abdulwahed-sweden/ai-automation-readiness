@@ -2,13 +2,13 @@
 
 **Understand your business before investing in AI.**
 
-A practical, evidence-based guide for organisations that want to improve their work, automate processes or use artificial intelligence. It helps managers and technical teams identify real problems, assess readiness and choose the right solution.
+A free, evidence-based AI readiness assessment and automation readiness assessment for businesses. The guide includes an AI readiness checklist, an AI readiness report template and a completed AI readiness report example, helping management and technical teams identify real problems and choose the right solution.
 
 ## Live website
 
 **[https://abdulwahed-sweden.github.io/ai-automation-readiness/](https://abdulwahed-sweden.github.io/ai-automation-readiness/)**
 
-[Methodology](METHODOLOGY.md) · [Assessment guide](ASSESSMENT.md) · [Report template](REPORT-TEMPLATE.md)
+[Methodology](METHODOLOGY.md) · [Assessment guide](ASSESSMENT.md) · [Report template](REPORT-TEMPLATE.md) · [Example report](example.html)
 
 ## Start with the problem
 
@@ -41,9 +41,9 @@ python3 -m http.server 8000
 
 Open `http://localhost:8000`. GitHub Pages publishes the root of `main`.
 
-The HTML pages reference content-versioned CSS and JavaScript filenames. When changing one of these assets, update its filename (first seven characters of its Git blob SHA) and all four page references, including the test constants. The unversioned assets remain temporarily for compatibility with cached pages.
+The HTML pages reference content-versioned CSS and JavaScript filenames. When changing one of these assets, update its filename (first seven characters of its Git blob SHA) and all five page references, including the test constants. Old stylesheets are removed when they are no longer referenced. Geist Variable is self-hosted from @fontsource-variable/geist 5.3.1; the font license is in [fonts/LICENSE](fonts/LICENSE).
 
-Run the dependency-free structural and contrast checks with `python3 tests/check_site.py`.
+Run the dependency-free structural and contrast checks with `python3 tests/check_site.py`. For optional real-browser checks, install Playwright and its Chromium browser, then run `python3 tests/check_browser.py` (screenshots and A4 PDFs are saved in `browser-check-output/`). The site itself has no runtime dependencies.
 
 ## License
 
