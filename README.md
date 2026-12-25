@@ -4,7 +4,11 @@
 
 A practical, evidence-based guide for organisations that want to improve their work, automate processes or use artificial intelligence. It helps managers and technical teams identify real problems, assess readiness and choose the right solution.
 
-[Read the guide](https://abdulwahed-sweden.github.io/ai-automation-readiness/) · [Methodology](METHODOLOGY.md) · [Assessment guide](ASSESSMENT.md) · [Report template](REPORT-TEMPLATE.md)
+## Live website
+
+**[https://abdulwahed-sweden.github.io/ai-automation-readiness/](https://abdulwahed-sweden.github.io/ai-automation-readiness/)**
+
+[Methodology](METHODOLOGY.md) · [Assessment guide](ASSESSMENT.md) · [Report template](REPORT-TEMPLATE.md)
 
 ## Start with the problem
 
