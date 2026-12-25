@@ -1,73 +1,73 @@
-# Organizational Readiness Assessment Report
-## تقرير تقييم جاهزية المؤسسة
+# Organisational readiness assessment report
 
-> قالب فارغ للاستخدام بإذن المؤسسة. لا تحفظ تقريراً مكتملاً أو أدلة حساسة في المستودع العام. لا يمثل هذا التقرير شهادة امتثال أو إذناً بالتنفيذ.
+Blank template for authorised use. Do not store completed reports or confidential evidence in this public repository. This report is not a compliance certificate or permission to execute actions.
 
-**المؤسسة:** [ ] · **نطاق التقييم:** [ ] · **الإصدار والتاريخ:** [ ] · **المقيّم:** [ ] · **مراجع المؤسسة ودوره:** [ ]
+**Organisation:** [ ] · **Scope:** [ ] · **Version and date:** [ ] · **Assessor:** [ ] · **Organisational reviewer and role:** [ ]
 
-## 1. Executive Assessment — التقييم التنفيذي
+## 1. Executive assessment
 
-- المشكلة المؤسسية:
-- نطاق الدراسة وما استُبعد:
-- أهم الأدلة والقيود:
-- القرارات المطلوبة من الإدارة:
-- التوصية العامة (وقد تكون عدم استخدام AI):
+- Business problem:
+- Scope and exclusions:
+- Key evidence and limitations:
+- Decisions required from management:
+- Overall recommendation (including no AI, if appropriate):
 
-## 2. Process Map — خريطة العمليات
+## 2. Process map
 
-| معرف العملية | البداية والنهاية | المالك | الحجم والزمن الحالي | المشكلة | الدليل |
+| Process ID | Start and end | Owner | Current volume and time | Problem | Evidence |
 |---|---|---|---|---|---|
 | | | | | | |
 
-## 3. Data & Knowledge Inventory — سجل البيانات والمعرفة
+## 3. Data and knowledge inventory
 
-| معرف المصدر | النوع والحجم | المالك | الجودة والحداثة | الحساسية والصلاحية | الاحتفاظ | الدليل |
+| Source ID | Type and volume | Owner | Quality and freshness | Sensitivity and access | Retention | Evidence |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-## 4. Policy & Access Matrix — مصفوفة السياسات والصلاحيات
+## 4. Policy and access matrix
 
-| العملية / السياسة | الدور | المسموح | الممنوع | شرط الموافقة | مرجع الدليل وحالته |
+| Action or policy | Role | Allowed | Forbidden | Approval condition | Evidence and status |
 |---|---|---|---|---|---|
 | | | | | | |
 
-## 5. Readiness & Gap Report — تقرير الجاهزية والفجوات
+## 5. Readiness and gap report
 
-| المجال / حالة الاستخدام | الوضع الحالي | حالة الدليل | الفجوة | أثرها | المالك | الجاهزية |
+| Area or use case | Current state | Evidence status | Gap | Impact | Owner | Readiness |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 
-## 6. Opportunity Portfolio — قائمة فرص التحسين
+## 6. Opportunity portfolio
 
-| الحالة | المشكلة | البدائل | الحل المقترح ومبرره | المخاطر | التكلفة التقديرية وافتراضاتها | القيمة المتوقعة | الأولوية ومبررها |
+| Use case | Problem | Alternatives | Recommendation and reason | Risks | Estimated cost and assumptions | Expected value | Priority and reason |
 |---|---|---|---|---|---|---|---|
 | | | | | | | | |
 
-## 7. Implementation Roadmap — خارطة طريق التنفيذ
+## 7. Implementation roadmap
 
-| المرحلة | المتطلبات السابقة | المسؤول | المخرجات | معيار القبول | نقطة التوقف / التراجع |
+| Phase | Prerequisites | Owner | Deliverable | Acceptance criteria | Stop or rollback point |
 |---|---|---|---|---|---|
 | | | | | | |
 
-### خطة القياس والتجربة
+### Measurement and pilot plan
 
-- خط الأساس ووحدة القياس:
-- الهدف ومدة التجربة:
-- البيانات المصرح بها:
-- حدود التنفيذ والموافقات:
-- معايير النجاح والفشل:
-- آلية التعافي والمراجعة:
+- Baseline and unit of measurement:
+- Target and pilot duration:
+- Authorised data:
+- Execution boundaries and approvals:
+- Success and failure criteria:
+- Recovery and review:
 
-### سجل الأدلة وعدم اليقين
+### Evidence and uncertainty register
 
-| معرف الدليل | مصدره وإصداره | التاريخ | الحالة | النطاق والحدود | المراجع |
+| Evidence ID | Source and version | Date | Status | Scope and limits | Reviewer |
 |---|---|---|---|---|---|
 | | | | | | |
 
-### القرارات والمراجعة
+### Decisions and review
 
-- المسائل المفتوحة:
-- الشروط قبل البدء:
-- صاحب القرار:
-- تاريخ المراجعة التالية:
-- توصية المقيّم، وقرار المؤسسة الفعلي (يسجلان منفصلين):
+- Open questions:
+- Conditions before starting:
+- Decision owner:
+- Next review date:
+- Assessor's recommendation:
+- Organisation's actual decision (record separately):

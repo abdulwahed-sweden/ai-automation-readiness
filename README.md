@@ -1,42 +1,44 @@
 # AI & Automation Readiness Assessment
 
-## تقييم جاهزية المؤسسات للذكاء الاصطناعي والأتمتة
+**Understand your business before investing in AI.**
 
-**افهم المؤسسة قبل إدخال الذكاء الاصطناعي.**
+A practical, evidence-based guide for organisations that want to improve their work, automate processes or use artificial intelligence. It helps managers and technical teams identify real problems, assess readiness and choose the right solution.
 
-منهجية قائمة على الأدلة لتقييم عمليات المؤسسة وبياناتها ومعرفتها وسياساتها وتقنياتها وأمنها وجاهزيتها التنظيمية؛ بهدف تحديد أين تحقق الرقمنة والأتمتة والذكاء الاصطناعي قيمة قابلة للقياس.
+[Read the guide](https://abdulwahed-sweden.github.io/ai-automation-readiness/) · [Methodology](METHODOLOGY.md) · [Assessment guide](ASSESSMENT.md) · [Report template](REPORT-TEMPLATE.md)
 
-> Technology-neutral. Evidence-driven. Business-first.
+## Start with the problem
 
-An evidence-based methodology for assessing business processes, data, knowledge, policies, technology, security, and organizational readiness to determine where digitalization, automation, and artificial intelligence can deliver measurable value.
+- What needs to improve?
+- What data, processes and rules are available?
+- Is AI the right solution, or would simpler software be better?
+- Who may access information, make decisions and approve actions?
+- What measurable result should the organisation expect?
 
-[المرجع الإرشادي](https://abdulwahed-sweden.github.io/ai-automation-readiness/) · [المنهجية](METHODOLOGY.md) · [دليل التقييم](ASSESSMENT.md) · [قالب التقرير](REPORT-TEMPLATE.md)
+The assessment may conclude that AI is not needed. That is a valid result.
 
-## لماذا هذا المرجع؟
+## Use the reference
 
-ليس المطلوب أن تشتري المؤسسة نموذج ذكاء اصطناعي أولاً ثم تبحث عن مشكلة تناسبه. المطلوب أن تعرف المشكلة، وتفهم البيانات والسياسات والصلاحيات، ثم تختار الحل المناسب. وقد تكون النتيجة أن الذكاء الاصطناعي غير ضروري.
+- **[Methodology](METHODOLOGY.md):** the ten assessment areas, evidence rules, recommendations and deliverables.
+- **[Assessment guide](ASSESSMENT.md):** interview questions, evidence requirements, inventory and decision templates.
+- **[Report template](REPORT-TEMPLATE.md):** a practical format for an organisation's final assessment.
+- **Website:** static English pages with a light default theme and optional dark mode.
 
-### أسئلة القرار الخمسة
+This is an open, technology-neutral guidance reference, not a certification, automated audit, legal compliance determination or a product that processes customer data. All examples are illustrative. No accounts, backend, analytics or AI requests are required.
 
-1. هل تحتاج المؤسسة فعلاً إلى الذكاء الاصطناعي؟
-2. ما المشكلات التي تستحق الحل؟
-3. هل تمتلك البيانات والمعرفة اللازمة؟
-4. هل لديها القواعد والصلاحيات اللازمة للتنفيذ الآمن؟
-5. ما الحل المناسب، وما ترتيب تنفيذه؟
+Do not upload real client documents, credentials, personal information or completed sensitive assessments to this public repository.
 
-## محتويات المرجع
+## Local preview
 
-- [METHODOLOGY.md](METHODOLOGY.md): المنهجية، المجالات، الأدلة، مسار القرار ومراحل البناء.
-- [ASSESSMENT.md](ASSESSMENT.md): أسئلة التقييم العملية، سجل المصادر، الحالات، ومتطلبات التوصيات.
-- [REPORT-TEMPLATE.md](REPORT-TEMPLATE.md): قالب تقرير التقييم التنفيذي والتقني.
-- `index.html` و`style.css`: نسخة القراءة العربية، مع مصطلحات إنجليزية مدروسة.
+Serve the repository root with a static HTTP server, for example:
 
-## حدود المشروع
+```sh
+python3 -m http.server 8000
+```
 
-هذا مرجع إرشادي مفتوح، مستقل عن مزودي الذكاء الاصطناعي والمنتجات. ليس أداة تدقيق قانونية أو شهادة امتثال أو برنامجاً لفحص المؤسسات تلقائياً، ولا يُنشئ تقريراً حقيقياً دون أدلة ومراجعة بشرية.
+Open `http://localhost:8000`. GitHub Pages publishes the root of `main`.
 
-لا تُرفع معلومات مؤسسات حقيقية أو تقارير حساسة أو بيانات اعتماد إلى هذا المستودع العام. الأمثلة توضيحية فقط. لا توجد حسابات أو خادم أو إرسال بيانات إلى نموذج خارجي.
+Run the dependency-free structural and contrast checks with `python3 tests/check_site.py`.
 
-## الرخصة
+## License
 
-MIT — انظر [LICENSE](LICENSE).
+MIT — [LICENSE](LICENSE).

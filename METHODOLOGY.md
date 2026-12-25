@@ -1,154 +1,149 @@
-# Assessment Methodology
-## منهجية تقييم الجاهزية
+# Assessment methodology
 
-**افهم المؤسسة قبل إدخال الذكاء الاصطناعي.**
+## 1. Purpose
 
-منهجية قائمة على الأدلة لتقييم عمليات المؤسسة وبياناتها ومعرفتها وسياساتها وتقنياتها وأمنها وجاهزيتها التنظيمية؛ بهدف تحديد أين تحقق الرقمنة والأتمتة والذكاء الاصطناعي قيمة قابلة للقياس.
+Understand the organisation before introducing technology. Identify the problem, collect evidence, assess the alternatives and justify a measurable improvement. Do not select AI or a vendor first and then search for a use case.
 
-## 1. البدء بالمؤسسة — Business First
+## 2. Scope and permission
 
-المسار الخاطئ: اختيار النموذج ← اختيار التقنية ← البحث عن مشكلة.
+Define the organisation or department, processes, objectives and authorised reviewer. Agree what information may be accessed. Work with non-sensitive references or authorised samples where possible. Do not collect credentials, personal data or confidential records into this public reference.
 
-المسار المقترح: مشكلة مؤسسية ← متطلبات وأدلة ← حلول ممكنة ← توصية مبررة.
+## 3. Ten assessment areas
 
-ليس نجاح التقييم مرهوناً بإدخال AI. قد تكون النتيجة تعديل إجراء أو رقمنة سجل أو تنفيذ قاعدة حتمية أو عدم إجراء أي تغيير.
+### 1. Business context
 
-## 2. المجالات العشرة
+Understand the organisation: its services, goals, problems, size and departments.
 
-### 01. Business Context — السياق المؤسسي
+**Interview questions:** Which services do you provide? Who benefits? Which problem costs the most time or money? What is in scope?
 
-طبيعة المؤسسة، حجمها، إداراتها، خدماتها، أهدافها والمشكلات التي تواجهها.
+**Evidence:** Service descriptions, an organisation chart, available performance measures and the agreed scope.
 
-**السؤال:** ما الخدمات التي تقدمونها؟ من المستفيد؟ ما المشكلة الأكثر تكلفة أو تكراراً؟ ما حدود الدراسة؟
+### 2. Business processes
 
-**الأدلة:** وصف الخدمات والهيكل التنظيمي، ومؤشرات العمل المتاحة، وتحديد نطاق التقييم.
+Follow real work from the first request to the final result. Find delays, repeated steps and exceptions.
 
-### 02. Process Assessment — تقييم العمليات
+**Interview questions:** How does a request start and finish? Who makes decisions? Where do people wait, repeat work or enter data manually?
 
-كيف يتم العمل فعلياً؟ من يبدأ العملية؟ أين تتوقف؟ أين يحصل التكرار والتأخير؟
+**Evidence:** A map of a real process, authorised and de-identified examples, processing times and waiting times.
 
-**السؤال:** كيف يبدأ الطلب وكيف ينتهي؟ من يقرر؟ ما الاستثناءات؟ أين يحدث الإدخال اليدوي؟
+### 3. Data
 
-**الأدلة:** مخطط عملية حقيقية، وعينة أعمال منزوعة الهوية، وأزمنة إنجاز وانتظار.
+Identify data sources, formats, volumes, quality, sensitivity, ownership and update frequency.
 
-### 03. Data Assessment — تقييم البيانات
+**Interview questions:** Where is the data? How many records or files exist, and how fast do they grow? Which source is authoritative? Who may use it?
 
-أنواع البيانات ومصادرها وحجمها وجودتها وحساسيتها وملكيتها وتكرار تحديثها.
+**Evidence:** Data inventory, access rules, authorised samples, quality and freshness measures.
 
-**السؤال:** أين البيانات؟ ما حجمها وعدد السجلات ومعدل نموها؟ هل توجد نسخة مرجعية؟ من يملك حق استخدامها؟
+### 4. Knowledge
 
-**الأدلة:** جرد المصادر والحقول والوصول، وعينات مصرح بها، وقياسات الجودة والحداثة.
+Identify the information employees need and check whether it is current and approved.
 
-### 04. Knowledge Management — إدارة المعرفة
+**Interview questions:** Are procedures documented? Who approves them? How is the valid version identified? What knowledge exists only in people’s heads?
 
-أين توجد معرفة المؤسسة؟ في الوثائق، أم في الأنظمة، أم في أذهان الموظفين؟ وهل هي معتمدة ومحدثة؟
+**Evidence:** Document register, source owners, versions, approval dates and known conflicts.
 
-**السؤال:** هل توجد إجراءات مكتوبة؟ من يعتمدها؟ كيف تُعرف الوثيقة السارية؟ ما المعرفة غير الموثقة؟
+### 5. Technology
 
-**الأدلة:** فهرس الوثائق، مالك كل مصدر، إصدار وتاريخ اعتماد، وتعارضات معروفة.
+Understand existing software, databases, interfaces and dependencies.
 
-### 05. Technology Assessment — تقييم البنية التقنية
+**Interview questions:** Which systems are used? Can they export data or provide an interface? What are their performance, availability and connectivity limits?
 
-الأنظمة الموجودة وقواعد البيانات والتطبيقات والتكاملات وطرق الوصول إلى المعلومات.
+**Evidence:** System and integration inventory, dependency maps, interface specifications and authorised tests.
 
-**السؤال:** ما الأنظمة القائمة؟ هل توفر واجهات أو تصديراً؟ ما حدود الأداء والتوافر والاتصال؟
+### 6. Policies and business rules
 
-**الأدلة:** جرد التطبيقات والتكاملات، وخرائط الاعتماد، ومواصفات الواجهات واختبارات مصرح بها.
+Understand the rules, decisions, exceptions and approval limits that govern work.
 
-### 06. Policies & Business Rules — السياسات وقواعد العمل
+**Interview questions:** What counts as an emergency? Who can approve costs? Which conditions and exceptions apply? Who owns each rule?
 
-ما المسموح وما الممنوع؟ وما القواعد التي تحدد كيفية اتخاذ القرارات وتنفيذ العمليات؟
+**Evidence:** Approved policies, version history, decision tables, exceptions and accountable roles.
 
-**السؤال:** متى يعتبر الطلب طارئاً؟ من يعتمد التكلفة؟ ما الشروط والاستثناءات؟ من يصادق على القاعدة؟
+### 7. Identity, security and trust
 
-**الأدلة:** سياسات معتمدة وسجل إصدارات، وجدول القرارات والاستثناءات، واسم صاحب القاعدة الوظيفي.
+Identify who may read, change, execute and approve, and where trust boundaries exist.
 
-### 07. Identity, Security & Trust — الهوية والأمن والثقة
+**Interview questions:** Who may read or change the data? Who can approve an action? How is unauthorised access refused? What crosses an organisational boundary?
 
-من يستطيع رؤية البيانات وتعديلها واتخاذ القرارات؟ وأين تقع حدود الثقة بين الأطراف والأنظمة؟
+**Evidence:** Access matrix, documented configuration and authorised tests that demonstrate access denial.
 
-**السؤال:** من يقرأ ومن يعدل ومن يوافق؟ كيف يُمنع الوصول غير المسموح؟ ما الذي يعبر حدود المؤسسة؟
+### 8. People and organisation
 
-**الأدلة:** مصفوفة صلاحيات، وإعدادات موثقة، واختبار رفض الوصول بإذن المؤسسة.
+Understand responsibilities, skills, decision owners and readiness for change.
 
-### 08. Human & Organizational Readiness — الجاهزية البشرية والتنظيمية
+**Interview questions:** Who owns each process? Who takes responsibility for exceptions? What skills and training are needed?
 
-المسؤوليات، مهارات الموظفين، أصحاب القرارات، والاستعداد لتغيير طرق العمل.
+**Evidence:** Interviews with relevant roles, responsibility mapping and a measurable training and adoption plan.
 
-**السؤال:** من يملك العملية؟ من يتحمل المسؤولية؟ ما المهارات المطلوبة؟ من سيعالج الاستثناءات؟
+### 9. Risk, privacy and governance
 
-**الأدلة:** مقابلات مع الأدوار المعنية، وتوزيع المسؤوليات، وخطة تدريب وتبنٍّ قابلة للقياس.
+Understand possible harm, sensitive operations, oversight, evidence and recovery.
 
-### 09. Risk, Privacy & Governance — المخاطر والخصوصية والحوكمة
+**Interview questions:** What can happen if a system fails? Which data must not be shared? What needs human approval? How will you recover and review decisions?
 
-أثر الأخطاء، وحساسية العمليات، ومتطلبات الرقابة والتدقيق والموافقة البشرية.
+**Evidence:** Risk register, retention rules, approval workflows and evidence of recovery or audit when available.
 
-**السؤال:** ما أسوأ نتيجة معقولة للفشل؟ ما البيانات التي لا يجوز مشاركتها؟ هل توجد خطة استعادة ومراجعة؟
+### 10. Business value
 
-**الأدلة:** سجل المخاطر، وسياسات الاحتفاظ، ومسارات الموافقة، وأدلة استعادة وتدقيق عند توفرها.
+Measure the current cost and effort, the expected benefit and the cost of implementation and operation.
 
-### 10. Business Value — القيمة التجارية والتشغيلية
+**Interview questions:** How many requests are handled? How much time and money do they take? What is a successful result? What will it cost to maintain?
 
-قياس التكلفة الحالية والوقت المهدور والأثر المتوقع للتحسين وتحديد الأولويات.
+**Evidence:** Dated baseline measurements, cost and benefit assumptions and agreed acceptance criteria.
 
-**السؤال:** كم طلباً نعالج؟ ما متوسط الوقت والتكلفة؟ ما معيار النجاح؟ ما تكاليف التشغيل والدعم؟
+## 4. Assess each use case separately
 
-**الأدلة:** خط أساس بقياسات مؤرخة، وافتراضات التكلفة والمنفعة، ومعايير قبول متفق عليها.
+An organisation can be ready to automate invoicing while not being ready to automate customer decisions. An overall readiness percentage can hide important gaps. Assess the current process, evidence, readiness, risk and business value separately.
 
-## 3. التقييم لكل حالة استخدام
+Readiness is one of: ready for a limited pilot, prerequisites needed, not ready, or out of scope. Readiness is not permission to execute.
 
-لا نعطي المؤسسة نسبة جاهزية شاملة بلا أساس. نقيس كل عملية أو حالة استخدام على حدة. نحفظ أدلة الوضع الحالي منفصلة عن جاهزية التنفيذ وأثر المخاطر.
+## 5. Evidence statuses
 
-الجاهزية المقترحة: جاهز للتحقق التجريبي، يحتاج متطلبات سابقة، غير جاهز، خارج النطاق. لا تعني الجاهزية تصريحاً بالتنفيذ.
-
-## 4. أدلة التقييم — Evidence-Based Assessment
-
-- **Verified — متحقق منها:** معلومة تدعمها أدلة ملائمة ضمن نطاق محدد.
-- **Declared — مصرّح بها:** معلومة ذكرها مسؤول ولم يُتحقق منها بعد.
-- **Partially Verified — متحقق منها جزئياً:** الأدلة المتاحة غير مكتملة.
-- **Contradicted — متناقضة:** توجد أدلة تناقض المعلومة.
-- **Unknown — غير معروفة:** لا تتوفر معلومات كافية.
-- **Not Applicable — لا ينطبق:** البند خارج نطاق الحالة مع توضيح السبب.
-
-يرتبط كل دليل بمعرّف مرجعي، ومصدره، وإصداره أو تاريخه، ونطاقه، ومن تحقق منه، والقيود المعروفة عليه. لا نطلب المحتوى الكامل إذا كفت بيانات وصفية أو عينة مصرح بها. التصريح ليس دليلاً على التنفيذ.
-
-## 5. اختيار الحل
-
-- **Process Improvement** — تحسين طريقة العمل
-- **Digitalization** — رقمنة العمل
-- **Deterministic Automation** — أتمتة حتمية
-- **AI Assistance** — مساعدة بالذكاء الاصطناعي
-- **AI + Human Approval** — ذكاء اصطناعي ورقابة بشرية
-- **No Action** — لا يوجد مبرر للتغيير
-
-ابدأ بالأبسط الذي يحقق المطلوب. لا تستخدم نموذجاً لحساب مبلغ معلوم، ولا تستخدم بحثاً دلالياً عندما تكفي استعلامات دقيقة. استخدم الذكاء الاصطناعي في الفهم أو المعرفة غير المنظمة عندما تثبت ملاءمته بالتقييم.
-
-قبل أي وصول إلى بيانات حقيقية: موافقة المؤسسة، هوية وصلاحيات، تحديد النطاق، وتقليل البيانات. قبل أي تنفيذ حساس: تحقق حتمي من القواعد، موافقة مخولة عند الحاجة، وإعادة تحقق وقت التنفيذ. يجب أن يظل مسار العمل آمناً إذا فشل النموذج.
-
-## 6. ترتيب تنفيذ أي توصية
-
-1. تحديد المشكلة والهدف ومقياس النجاح وخط الأساس.
-2. جمع الأدلة وتحديد المالك والنطاق والمستفيدين.
-3. تحديد الفجوات ومتطلبات الأمان والسياسات والتكامل.
-4. مقارنة البدائل دون تفضيل مزود أو منتج مسبقاً.
-5. مراجعة المخاطر والتكلفة والمنفعة والقيود المعلومة.
-6. اقتراح تجربة محدودة، بمعيار قبول واضح ومسؤول مخول وخطة توقف أو تراجع.
-7. قياس أثر التجربة قبل التوسع؛ إعادة التقييم عند تغير البيانات أو القواعد.
-
-## 7. المخرجات
-
-- **Executive Assessment — التقييم التنفيذي:** الوضع الحالي للمؤسسة والمشكلات الرئيسية والقرارات المطلوبة من الإدارة.
-- **Process Map — خريطة العمليات:** كيفية سير العمل ومواقع الاختناقات.
-- **Data & Knowledge Inventory — سجل البيانات والمعرفة:** المصادر المتاحة والمفقودة ومستويات الجودة والحساسية.
-- **Policy & Access Matrix — مصفوفة السياسات والصلاحيات:** الأدوار والمسؤوليات والقرارات وحدود الوصول.
-- **Readiness & Gap Report — تقرير الجاهزية والفجوات:** ما هو جاهز، وما يحتاج إلى إصلاح، وما يمنع التنفيذ.
-- **Opportunity Portfolio — قائمة فرص التحسين:** العمليات المرشحة للرقمنة أو الأتمتة أو الذكاء الاصطناعي، مرتبة وفق الأولوية.
-- **Implementation Roadmap — خارطة طريق التنفيذ:** مراحل العمل ومتطلباتها والمخرجات ومعايير القبول.
-
-## 8. تطوير المرجع نفسه
-
-- **Assessment Methodology:** توثيق المنهجية والأسئلة وقواعد التقييم.
-- **Reference Assessments:** اختبار المنهجية على حالات نموذجية معلّمة بوضوح: صيانة عقارات، تعليم، صناعة.
-- **Assessment Software:** يبنى فقط إذا أثبتت المنهجية حاجة فعلية إلى أداة، وبناءً على المتطلبات المتحققة.
-
-لا نختار لغة أو قاعدة بيانات أو نموذجاً الآن. هذا المرجع لا يبيع حلاً محدداً، ولا يقدّم ضمان امتثال أو شهادة جاهزية مستقلة.
+- **Verified:** Relevant evidence supports the statement within a defined scope.
+- **Declared:** An authorised person stated it; it has not yet been verified.
+- **Partially verified:** The available evidence is incomplete.
+- **Contradicted:** Available evidence conflicts with the statement.
+- **Unknown:** There is not enough information to reach a conclusion.
+- **Not applicable:** The item is outside the defined scope, with a reason recorded.
+
+Each evidence entry has a source reference, version or date, scope, reviewer and known limitations. A statement is not proof of implementation. Where information is missing or contradictory, record the uncertainty rather than inventing a result.
+
+## 6. Select the appropriate solution
+
+- **Process improvement:** Simplify or clarify how people work.
+- **Digitalisation:** Replace manual records with reliable digital information.
+- **Deterministic automation:** Use explicit rules and predictable software for repeatable work.
+- **AI assistance:** Use AI for tasks that need language, pattern recognition or unstructured knowledge.
+- **AI with human approval:** Use AI to assist a decision while a qualified person remains accountable.
+- **No change:** Do not introduce a solution without a justified benefit.
+
+Use the simplest solution that meets the need. Retrieve structured data with precise queries where appropriate. Use language models or retrieval from approved knowledge only where they are justified by the task and evaluation.
+
+Enforce access rights before data is retrieved. Validate proposed actions using deterministic rules. Require authorised approval before sensitive actions and re-check permissions and state at execution time. A model failure must not make the process unsafe.
+
+## 7. Make a justified recommendation
+
+1. Define the problem, goal, scope and measurable baseline.
+2. Collect evidence and identify the accountable owner.
+3. Identify gaps and prerequisites in data, policies, security and integration.
+4. Compare alternatives without favouring a vendor or product.
+5. Explain uncertainty, cost, risk, assumptions and expected benefit.
+6. Describe a limited pilot, acceptance criteria, reviewer and stop or rollback conditions.
+7. Measure the result before scaling. Reassess when data, policies or processes change.
+
+## 8. Deliverables
+
+- **Executive assessment:** The current situation, key problems and decisions needed from management.
+- **Process map:** How work flows between people and systems, and where delays occur.
+- **Data and knowledge inventory:** Available and missing information, its quality, ownership and sensitivity.
+- **Policy and access matrix:** Roles, responsibilities, rules, approvals and access boundaries.
+- **Readiness and gap report:** What is ready, what needs improvement and what blocks implementation.
+- **Opportunity portfolio:** Prioritised opportunities for process improvement, digitalisation, automation or AI.
+- **Implementation roadmap:** Phases, prerequisites, owners, deliverables and acceptance criteria.
+
+## 9. Development of this reference
+
+- **Assessment methodology:** document the questions, concepts, evidence and decision rules.
+- **Reference assessments:** test the method using clearly labelled illustrative examples from property maintenance, education and industry.
+- **Assessment software:** build software only after a real need and its requirements are established.
+
+The method remains independent of specific AI providers, programming languages and products. It is guidance, not a certification or a guarantee of legal compliance.
